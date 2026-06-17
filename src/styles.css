@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-gold: #e8b34b;
+  --color-mist: #9fc3d8;
+  --color-ember: #ff6b5e;
+  --color-sage: #5ee8a5;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0b141d;
+  color: #eef4f8;
+  font-family: var(--font-body);
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+}
+
+/* The world is scrolled through an internal container — hide its scrollbar everywhere. */
+* {
+  scrollbar-width: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* Floating landmark label rendered inside the 3D world */
+.chip {
+  pointer-events: none;
+  white-space: nowrap;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(10, 20, 30, 0.55);
+  backdrop-filter: blur(8px);
+  color: #f5ead2;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: opacity 0.5s ease;
+}
+
+.glass {
+  background: rgba(16, 28, 40, 0.55);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+}

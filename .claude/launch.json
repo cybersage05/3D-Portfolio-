@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "journey",
+      "runtimeExecutable": "D:\\Claude\\tools\\node-v22.14.0-win-x64\\npm.cmd",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "D:\\Claude\\journey-of-quality",
+      "port": 5173
+    }
+  ]
+}
